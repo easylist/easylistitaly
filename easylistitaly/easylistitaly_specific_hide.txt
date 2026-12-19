@@ -1402,7 +1402,7 @@ laputa.it##.mbt-book-buybuttons
 ilmeteo.net##.megabanner
 pistoiasport.com##.menu-banner-wrapper
 anisearch.it##.merchandise
-24live.it,70-80.it,ecoaltomolise.net,malpensa24.it,materanews.net,nanotv.it,newslinet.com,potenzanews.net,settegiorniatortona.it,teleoccidente.it,terraetradizione.com,vulturenews.net##.metaslider
+24live.it,70-80.it,ecoaltomolise.net,malpensa24.it,materanews.net,nanotv.it,newslinet.com,potenzanews.net,reggioreport.it,settegiorniatortona.it,teleoccidente.it,terraetradizione.com,vulturenews.net##.metaslider
 oksiena.it##.meteo
 cronachedelsannio.it##.mgvyo
 sestonotizie.it##.mh-banner
