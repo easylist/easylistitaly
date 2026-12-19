@@ -1510,6 +1510,8 @@ radiociak.it##.pop_up_modal_content > a
 pordenoneoggi.it##.porde-widget
 notizielazio.it##.post-middle-banner
 ilcorrieredelgiorno.it##.poste
+pasqualepillitteri.it##.pp-ad-slot
+pasqualepillitteri.it##.pp-tg-box
 comingsoon.it##.primeTrack
 nursetimes.org##.primobanner-320
 redacon.it##.prj_artcorr_container
